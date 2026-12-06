@@ -1,5 +1,3 @@
-<a href="https://marql.one"><img src="https://raw.githubusercontent.com/marql-one/bakery-skills/main/assets/banner.png" alt="marql" width="100%"></a>
-
 marql is the AI operator for multi-location retail chains. Here we publish open data from our retail research and small tools that work on the files shops already have.
 
 | Repository | What it is |
